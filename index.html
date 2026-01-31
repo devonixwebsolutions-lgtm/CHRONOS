@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHRONOS - Swiss Luxury Timepieces</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Luxury Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="watch-loader">
+                <div class="watch-circle"></div>
+                <div class="watch-hand hour"></div>
+                <div class="watch-hand minute"></div>
+            </div>
+            <h1 class="brand-name">CHRONOS</h1>
+            <p class="tagline">Swiss Made Excellence</p>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">CHRONOS</span>
+            </div>
+            
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="./collections.html" class="nav-link">Collections</a></li>
+                <li><a href="./heritage.html" class="nav-link">Heritage</a></li>
+                <li><a href="./craftsmanship.html" class="nav-link">Craftsmanship</a></li>
+                <li><a href="./boutiques.html" class="nav-link">Boutiques</a></li>
+                <li><a href="./contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="search-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+            <div class="geometric-pattern"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span>EST. 1889</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-word">PRECISION</span>
+                <span class="title-word">REDEFINED</span>
+            </h1>
+            <p class="hero-subtitle">Masterpieces of Swiss Watchmaking Excellence</p>
+            <div class="hero-cta">
+                <a href="collections.html" class="btn btn-primary">Explore Collection</a>
+                <a href="heritage.html" class="btn btn-outline">Discover Heritage</a>
+            </div>
+        </div>
+
+        <div class="hero-watch-display">
+            <div class="watch-container">
+                <div class="watch-glow"></div>
+                <div class="watch-image-wrapper">
+                    <div class="watch-reflection"></div>
+                    <svg class="watch-svg" viewBox="0 0 400 400">
+                        <defs>
+                            <linearGradient id="metalGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#e8e8e8;stop-opacity:1" />
+                                <stop offset="50%" style="stop-color:#ffffff;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#d4d4d4;stop-opacity:1" />
+                            </linearGradient>
+                            <radialGradient id="dialGradient">
+                                <stop offset="0%" style="stop-color:#1a1a1a;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#0a0a0a;stop-opacity:1" />
+                            </radialGradient>
+                        </defs>
+                        
+                        <circle cx="200" cy="200" r="180" fill="url(#metalGradient)" stroke="#888" stroke-width="2"/>
+                        <circle cx="200" cy="200" r="160" fill="url(#dialGradient)"/>
+                        
+                        <g class="hour-markers">
+                            <rect x="198" y="60" width="4" height="20" fill="#b4846c" rx="2"/>
+                            <rect x="318" y="198" width="20" height="4" fill="#b4846c" rx="2"/>
+                            <rect x="198" y="320" width="4" height="20" fill="#b4846c" rx="2"/>
+                            <rect x="62" y="198" width="20" height="4" fill="#b4846c" rx="2"/>
+                        </g>
+                        
+                        <g class="watch-hands">
+                            <line x1="200" y1="200" x2="200" y2="110" stroke="#b4846c" stroke-width="6" stroke-linecap="round" class="hour-hand"/>
+                            <line x1="200" y1="200" x2="200" y2="80" stroke="#e8e8e8" stroke-width="4" stroke-linecap="round" class="minute-hand"/>
+                            <line x1="200" y1="200" x2="200" y2="90" stroke="#7c9885" stroke-width="2" stroke-linecap="round" class="second-hand"/>
+                        </g>
+                        
+                        <circle cx="200" cy="200" r="8" fill="#b4846c"/>
+                        <circle cx="200" cy="200" r="4" fill="#1a1a1a"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="scroll-text">SCROLL</div>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+<!-- Featured Collections Preview -->
+<section class="featured-section">
+    <div class="section-header">
+        <span class="section-subtitle">Our Finest</span>
+        <h2 class="section-title">Signature Collections</h2>
+        <div class="title-line"></div>
+    </div>
+
+    <div class="featured-grid">
+
+        <!-- Royal Classic -->
+        <div class="featured-card">
+            <div class="featured-image"
+                 style="
+                 background:url('https://m.media-amazon.com/images/I/61xOQJkECLL._AC_UY1000_.jpg')
+                 center/cover no-repeat;
+                 height:260px;
+                 position:relative;
+                 ">
+            </div>
+            <div class="featured-content">
+                <h3>Royal Classic</h3>
+                <p>Timeless elegance meets contemporary sophistication</p>
+                <a href="collections.html" class="featured-link">Explore →</a>
+            </div>
+        </div>
+
+        <!-- Ocean Master -->
+        <div class="featured-card">
+            <div class="featured-image"
+                 style="
+                 background:url('https://12and60.com/wp-content/uploads/2018/02/phoibos-oceanmasterauto-14.jpg')
+                 center/cover no-repeat;
+                 height:260px;
+                 position:relative;
+                 ">
+            </div>
+            <div class="featured-content">
+                <h3>Ocean Master</h3>
+                <p>Performance diving watch with 300m water resistance</p>
+                <a href="collections.html" class="featured-link">Explore →</a>
+            </div>
+        </div>
+
+        <!-- Skeleton Elite -->
+        <div class="featured-card">
+            <div class="featured-image"
+                 style="
+                 background:url('https://www.louisxviwatches.com/cdn/shop/files/paris-2020-02.jpg?v=1746797520&width=1600')
+                 center/cover no-repeat;
+                 height:260px;
+                 position:relative;
+                 ">
+            </div>
+            <div class="featured-content">
+                <h3>Skeleton Elite</h3>
+                <p>Transparent artistry showcasing mechanical mastery</p>
+                <a href="collections.html" class="featured-link">Explore →</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="view-all-cta">
+        <a href="collections.html" class="btn btn-outline">View All Collections</a>
+    </div>
+</section>
+
+
+    <!-- Heritage Preview -->
+    <section class="heritage-preview">
+        <div class="heritage-split">
+            <div class="heritage-image">
+                <div class="image-overlay"></div>
+            </div>
+            <div class="heritage-text">
+                <span class="section-subtitle">Since 1889</span>
+                <h2 class="section-title">Legacy of Excellence</h2>
+                <p>For over a century, CHRONOS has been at the forefront of Swiss watchmaking, crafting timepieces that transcend generations.</p>
+                <div class="heritage-stats-preview">
+                    <div class="stat-item">
+                        <span class="stat-number">135+</span>
+                        <span class="stat-label">Years</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">47</span>
+                        <span class="stat-label">Craftsmen</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">200+</span>
+                        <span class="stat-label">Hours</span>
+                    </div>
+                </div>
+                <a href="heritage.html" class="btn btn-primary">Our Story</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Craftsmanship Highlight -->
+    <section class="craft-highlight">
+        <div class="section-header">
+            <span class="section-subtitle">The Art</span>
+            <h2 class="section-title">Swiss Craftsmanship</h2>
+            <div class="title-line"></div>
+        </div>
+
+        <div class="craft-preview-grid">
+            <div class="craft-preview-card">
+                <div class="craft-icon">
+                    <svg viewBox="0 0 100 100" width="60" height="60">
+                        <circle cx="50" cy="50" r="45" stroke="#b4846c" stroke-width="2" fill="none"/>
+                        <line x1="50" y1="50" x2="50" y2="20" stroke="#b4846c" stroke-width="2"/>
+                    </svg>
+                </div>
+                <h3>Hand Assembly</h3>
+                <p>Master watchmakers with decades of experience</p>
+            </div>
+
+            <div class="craft-preview-card">
+                <div class="craft-icon">
+                    <svg viewBox="0 0 100 100" width="60" height="60">
+                        <path d="M20,50 L50,20 L80,50 L50,80 Z" stroke="#b4846c" stroke-width="2" fill="none"/>
+                    </svg>
+                </div>
+                <h3>Premium Materials</h3>
+                <p>Finest Swiss steel, gold, and sapphire</p>
+            </div>
+
+            <div class="craft-preview-card">
+                <div class="craft-icon">
+                    <svg viewBox="0 0 100 100" width="60" height="60">
+                        <polygon points="50,15 65,40 92,45 71,65 76,92 50,78 24,92 29,65 8,45 35,40" stroke="#b4846c" stroke-width="2" fill="none"/>
+                    </svg>
+                </div>
+                <h3>Lifetime Warranty</h3>
+                <p>Comprehensive coverage for generations</p>
+            </div>
+        </div>
+
+        <div class="craft-cta">
+            <a href="craftsmanship.html" class="btn btn-outline">Learn More</a>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="newsletter-content">
+            <h2>Stay Updated</h2>
+            <p>Subscribe to receive news about new collections and exclusive events</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <span class="logo-icon">◈</span>
+                    <span class="logo-text">CHRONOS</span>
+                </div>
+                <p class="footer-tagline">Swiss Made Excellence Since 1889</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">YouTube</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Collections</h4>
+                <ul class="footer-links">
+                    <li><a href="collections.html">Royal Classic</a></li>
+                    <li><a href="collections.html">Ocean Master</a></li>
+                    <li><a href="collections.html">Heritage 1889</a></li>
+                    <li><a href="collections.html">Skeleton Elite</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul class="footer-links">
+                    <li><a href="heritage.html">Heritage</a></li>
+                    <li><a href="craftsmanship.html">Craftsmanship</a></li>
+                    <li><a href="boutiques.html">Boutiques</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Customer Care</h4>
+                <ul class="footer-links">
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="boutiques.html">Find a Boutique</a></li>
+                    <li><a href="#">Service & Warranty</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 CHRONOS. All Rights Reserved. Swiss Made.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
